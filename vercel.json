@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://sites.google.com/bankstreet.edu/mads-test-site/mads-test-site",
+      "permanent": false
+    }
+  ]
+}
